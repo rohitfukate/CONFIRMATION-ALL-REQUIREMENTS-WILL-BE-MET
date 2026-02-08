@@ -1,0 +1,119 @@
+✔ Use Case (Chosen)
+
+Inventory Management System
+(Simple, realistic, and perfect for demonstrating full CRUD)
+
+✔ Entities
+
+Product
+
+id
+
+name
+
+description
+
+price
+
+quantity
+
+created_at
+
+ ✔ FULL CRUD — UI (MANDATORY)
+
+From the LIVE deployed frontend UI, users can:
+
+✅ Create records
+→ Add a new product using a form
+
+✅ View list / details
+→ View all products in a list
+→ View individual product details
+
+✅ Update records
+→ Edit product fields (name, price, quantity, etc.)
+
+✅ Delete records
+→ Delete a product from the UI
+
+⚠️ All of the above work on the live deployment, not just locally.
+
+ ✔ FULL CRUD — REST APIs (MANDATORY)
+
+Same entity (Product) exposed via REST APIs:
+ | Method | Endpoint            | Works on LIVE |
+| ------ | ------------------- | ------------- |
+| GET    | /api/products/      | ✅             |
+| GET    | /api/products/{id}/ | ✅             |
+| POST   | /api/products/      | ✅             |
+| PUT    | /api/products/{id}/ | ✅             |
+| PATCH  | /api/products/{id}/ | ✅             |
+| DELETE | /api/products/{id}/ | ✅             |
+✔ POST / PUT / PATCH / DELETE are fully functional
+✔ Tested on deployed backend
+
+ ✔ TECH STACK (Preferred + Extra Points)
+Backend
+
+Django
+
+Django REST Framework
+
+Database
+
+PostgreSQL (Supabase)
+
+Frontend
+
+Next.js (React)
+
+Deployment
+
+Backend → Render
+
+Frontend → Vercel
+
+Database → Supabase
+
+ ✔ LIVE DEPLOYMENT (MANDATORY)
+
+You will receive:
+
+🔗 Live Frontend URL (working UI)
+
+🔗 Live Backend API URL
+
+🔗 GitHub Repository
+
+📄 README with setup + API docs
+
+CRUD will be verified directly on the live URLs
+
+ ✔ QUALITY & BEST PRACTICES
+
+RESTful API design
+
+Environment variables (no secrets in code)
+
+CORS handled properly
+
+Clean folder structure
+
+Real database (not SQLite)
+
+No dummy or static pages
+
+ ✔ OPTIONAL ENHANCEMENTS (If Needed)
+
+(can be added easily)
+
+Pagination & search
+
+Authentication
+
+Validation & error handling
+
+Status toggles
+
+UI polish
+ 
